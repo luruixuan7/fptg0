@@ -1,0 +1,78 @@
+#!/bin/bash
+# Hyperparameter experiments for MixFLinear
+# Exp1: Frequency Retention (25%, 50%, 75%)
+# Exp2: Complex MLP Depth (1, 2, 4, 5)
+# Datasets: Electricity (321ch), Traffic (862ch), Solar (137ch)
+# Pred_lens: 96, 336. L=336, lr=0.001, epochs=15
+cd /home/project/FilterNet
+
+PY="/home/vipuser/anaconda3/bin/python"
+ROOT="./dataset/"
+
+echo "============================================"
+echo "EXP 1: Frequency Retention Ratio"
+echo "============================================"
+
+echo "=== FreqRetain 25% ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR025_336_96 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR025_336_336 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR025_336_96 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR025_336_336 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR025_336_96 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR025_336_336 --model MixFLinear_freqRetain_025 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "=== FreqRetain 50% ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR050_336_96 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR050_336_336 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR050_336_96 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR050_336_336 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR050_336_96 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR050_336_336 --model MixFLinear_freqRetain_050 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "=== FreqRetain 75% ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR075_336_96 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_FR075_336_336 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR075_336_96 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_FR075_336_336 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR075_336_96 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_FR075_336_336 --model MixFLinear_freqRetain_075 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "============================================"
+echo "EXP 2: Complex MLP Depth"
+echo "============================================"
+
+echo "=== Depth 1 ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D1_336_96 --model MixFLinear_depth1 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D1_336_336 --model MixFLinear_depth1 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D1_336_96 --model MixFLinear_depth1 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D1_336_336 --model MixFLinear_depth1 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D1_336_96 --model MixFLinear_depth1 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D1_336_336 --model MixFLinear_depth1 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "=== Depth 2 ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D2_336_96 --model MixFLinear_depth2 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D2_336_336 --model MixFLinear_depth2 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D2_336_96 --model MixFLinear_depth2 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D2_336_336 --model MixFLinear_depth2 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D2_336_96 --model MixFLinear_depth2 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D2_336_336 --model MixFLinear_depth2 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "=== Depth 4 ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D4_336_96 --model MixFLinear_depth4 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D4_336_336 --model MixFLinear_depth4 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D4_336_96 --model MixFLinear_depth4 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D4_336_336 --model MixFLinear_depth4 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D4_336_96 --model MixFLinear_depth4 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D4_336_336 --model MixFLinear_depth4 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "=== Depth 5 ==="
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D5_336_96 --model MixFLinear_depth5 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path electricity.csv --model_id ECL_D5_336_336 --model MixFLinear_depth5 --data custom --features M --enc_in 321 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 16 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D5_336_96 --model MixFLinear_depth5 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path traffic.csv --model_id Traffic_D5_336_336 --model MixFLinear_depth5 --data custom --features M --enc_in 862 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 8 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D5_336_96 --model MixFLinear_depth5 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 96 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+$PY -u run.py --task_name long_term_forecast --is_training 1 --root_path $ROOT --data_path solar.csv --model_id Solar_D5_336_336 --model MixFLinear_depth5 --data custom --features M --enc_in 137 --seq_len 336 --label_len 48 --pred_len 336 --hidden_size 256 --train_epochs 15 --batch_size 32 --patience 5 --learning_rate 0.001 --des Exp --itr 1
+
+echo "============================================"
+echo "ALL HPARAM EXPERIMENTS DONE!"
+echo "============================================"

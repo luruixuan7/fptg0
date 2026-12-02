@@ -1,0 +1,38 @@
+{
+  "weather": {
+    "n_ch": 21,
+    "mean": 0.7177,
+    "std": 0.2487,
+    "range": 0.8139,
+    "min_ch": 11,
+    "max_ch": 0,
+    "min_val": 0.183,
+    "max_val": 0.9969
+  },
+  "electricity": {
+    "n_ch": 321,
+    "mean": 0.6748,
+    "std": 0.0831,
+    "range": 0.5739,
+    "min_ch": 83,
+    "max_ch": 120,
+    "min_val": 0.3198,
+    "max_val": 0.8937
+  },
+  "traffic": {
+    "n_ch": 862,
+    "mean": 0.4482,
+    "std": 0.0792,
+    "range": 0.4516,
+    "min_ch": 354,
+    "max_ch": 267,
+    "min_val": 0.2524,
+    "max_val": 0.704
+  },
+  "weather_detail": {
+    "high_ch": 0,
+    "high_ratio": 0.9969,
+    "low_ch": 11,
+    "low_ratio": 0.183
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "ETTh1": {
+    "low10_ratio": 0.553,
+    "peak_bin": 1,
+    "spectral_entropy": 0.7537
+  },
+  "ETTh2": {
+    "low10_ratio": 0.7116,
+    "peak_bin": 1,
+    "spectral_entropy": 0.5573
+  },
+  "ETTm1": {
+    "low10_ratio": 0.679,
+    "peak_bin": 1,
+    "spectral_entropy": 0.6838
+  },
+  "ETTm2": {
+    "low10_ratio": 0.7772,
+    "peak_bin": 1,
+    "spectral_entropy": 0.4724
+  },
+  "weather": {
+    "low10_ratio": 0.6776,
+    "peak_bin": 1,
+    "spectral_entropy": 0.6302
+  },
+  "electricity": {
+    "low10_ratio": 0.6972,
+    "peak_bin": 1,
+    "spectral_entropy": 0.5379
+  },
+  "traffic": {
+    "low10_ratio": 0.4268,
+    "peak_bin": 1,
+    "spectral_entropy": 0.8067
+  },
+  "solar": {
+    "low10_ratio": 0.7037,
+    "peak_bin": 1,
+    "spectral_entropy": 0.7044
+  },
+  "exchange_rate": {
+    "low10_ratio": 0.9524,
+    "peak_bin": 1,
+    "spectral_entropy": 0.1511
+  },
+  "PEMS03": {
+    "low10_ratio": 0.7071,
+    "peak_bin": 1,
+    "spectral_entropy": 0.6189
+  },
+  "PEMS-BAY": {
+    "low10_ratio": 0.8673,
+    "peak_bin": 1,
+    "spectral_entropy": 0.3569
+  }
+}

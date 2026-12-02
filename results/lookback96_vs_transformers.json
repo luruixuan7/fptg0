@@ -1,0 +1,1043 @@
+{
+ "comparisons": 56,
+ "models": [
+  "FPTG",
+  "iTransformer",
+  "PatchTST",
+  "FEDformer",
+  "Autoformer",
+  "Informer",
+  "Pyraformer"
+ ],
+ "wins": {
+  "FPTG": {
+   "MSE": 13.0,
+   "MAE": 15.0
+  },
+  "iTransformer": {
+   "MSE": 9.0,
+   "MAE": 9.5
+  },
+  "PatchTST": {
+   "MSE": 4.0,
+   "MAE": 3.5
+  },
+  "FEDformer": {
+   "MSE": 2.0,
+   "MAE": 0.0
+  },
+  "Autoformer": {
+   "MSE": 0.0,
+   "MAE": 0.0
+  },
+  "Informer": {
+   "MSE": 0.0,
+   "MAE": 0.0
+  },
+  "Pyraformer": {
+   "MSE": 0.0,
+   "MAE": 0.0
+  }
+ },
+ "share": {
+  "FPTG": 0.5,
+  "iTransformer": 0.33035714285714285,
+  "PatchTST": 0.13392857142857142,
+  "FEDformer": 0.03571428571428571,
+  "Autoformer": 0.0,
+  "Informer": 0.0,
+  "Pyraformer": 0.0
+ },
+ "pairwise_fptg_better": {
+  "iTransformer": 32,
+  "PatchTST": 36,
+  "FEDformer": 43,
+  "Autoformer": 47,
+  "Informer": 49,
+  "Pyraformer": 53
+ },
+ "per_dataset_fptg_strict_wins": {
+  "ETTh1": {
+   "n": 8,
+   "fptg": 4
+  },
+  "ETTh2": {
+   "n": 8,
+   "fptg": 0
+  },
+  "ETTm1": {
+   "n": 8,
+   "fptg": 7
+  },
+  "ETTm2": {
+   "n": 8,
+   "fptg": 7
+  },
+  "Exchange": {
+   "n": 8,
+   "fptg": 2
+  },
+  "Traffic": {
+   "n": 8,
+   "fptg": 0
+  },
+  "Weather": {
+   "n": 8,
+   "fptg": 8
+  }
+ },
+ "rows": [
+  {
+   "dataset": "ETTh1",
+   "pred": 96,
+   "fptg": [
+    0.3685900773297949,
+    0.3941246001200359
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.386,
+     0.405
+    ],
+    "PatchTST": [
+     0.414,
+     0.419
+    ],
+    "FEDformer": [
+     0.376,
+     0.42
+    ],
+    "Autoformer": [
+     0.449,
+     0.459
+    ],
+    "Informer": [
+     0.865,
+     0.713
+    ],
+    "Pyraformer": [
+     0.664,
+     0.612
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh1",
+   "pred": 192,
+   "fptg": [
+    0.43307101097568873,
+    0.42378595798332125
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.441,
+     0.436
+    ],
+    "PatchTST": [
+     0.46,
+     0.445
+    ],
+    "FEDformer": [
+     0.42,
+     0.448
+    ],
+    "Autoformer": [
+     0.5,
+     0.482
+    ],
+    "Informer": [
+     1.008,
+     0.792
+    ],
+    "Pyraformer": [
+     0.79,
+     0.681
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh1",
+   "pred": 336,
+   "fptg": [
+    0.4867402928634336,
+    0.45058294460909304
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.487,
+     0.458
+    ],
+    "PatchTST": [
+     0.501,
+     0.466
+    ],
+    "FEDformer": [
+     0.459,
+     0.465
+    ],
+    "Autoformer": [
+     0.521,
+     0.496
+    ],
+    "Informer": [
+     1.107,
+     0.809
+    ],
+    "Pyraformer": [
+     0.891,
+     0.738
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh1",
+   "pred": 720,
+   "fptg": [
+    0.5405152557156584,
+    0.49496142278662
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.503,
+     0.491
+    ],
+    "PatchTST": [
+     0.5,
+     0.488
+    ],
+    "FEDformer": [
+     0.506,
+     0.507
+    ],
+    "Autoformer": [
+     0.514,
+     0.512
+    ],
+    "Informer": [
+     1.181,
+     0.865
+    ],
+    "Pyraformer": [
+     0.963,
+     0.782
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh2",
+   "pred": 96,
+   "fptg": [
+    0.29653042252953005,
+    0.34549787093214757
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.148,
+     0.24
+    ],
+    "PatchTST": [
+     0.181,
+     0.27
+    ],
+    "FEDformer": [
+     0.193,
+     0.308
+    ],
+    "Autoformer": [
+     0.201,
+     0.317
+    ],
+    "Informer": [
+     0.274,
+     0.368
+    ],
+    "Pyraformer": [
+     0.386,
+     0.449
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh2",
+   "pred": 192,
+   "fptg": [
+    0.3659474996773006,
+    0.3913222979816552
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.162,
+     0.253
+    ],
+    "PatchTST": [
+     0.188,
+     0.274
+    ],
+    "FEDformer": [
+     0.201,
+     0.315
+    ],
+    "Autoformer": [
+     0.222,
+     0.334
+    ],
+    "Informer": [
+     0.296,
+     0.386
+    ],
+    "Pyraformer": [
+     0.386,
+     0.443
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh2",
+   "pred": 336,
+   "fptg": [
+    0.4282476955025744,
+    0.43160859493937614
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.178,
+     0.269
+    ],
+    "PatchTST": [
+     0.204,
+     0.293
+    ],
+    "FEDformer": [
+     0.214,
+     0.329
+    ],
+    "Autoformer": [
+     0.231,
+     0.338
+    ],
+    "Informer": [
+     0.3,
+     0.394
+    ],
+    "Pyraformer": [
+     0.378,
+     0.443
+    ]
+   }
+  },
+  {
+   "dataset": "ETTh2",
+   "pred": 720,
+   "fptg": [
+    0.45100603008893614,
+    0.45529278720462285
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.225,
+     0.317
+    ],
+    "PatchTST": [
+     0.246,
+     0.324
+    ],
+    "FEDformer": [
+     0.246,
+     0.355
+    ],
+    "Autoformer": [
+     0.254,
+     0.361
+    ],
+    "Informer": [
+     0.373,
+     0.439
+    ],
+    "Pyraformer": [
+     0.376,
+     0.445
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm1",
+   "pred": 96,
+   "fptg": [
+    0.3149755834812539,
+    0.3528765669093351
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.334,
+     0.368
+    ],
+    "PatchTST": [
+     0.329,
+     0.367
+    ],
+    "FEDformer": [
+     0.379,
+     0.419
+    ],
+    "Autoformer": [
+     0.505,
+     0.475
+    ],
+    "Informer": [
+     0.672,
+     0.571
+    ],
+    "Pyraformer": [
+     0.543,
+     0.51
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm1",
+   "pred": 192,
+   "fptg": [
+    0.3627363022488186,
+    0.3804037388624923
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.377,
+     0.391
+    ],
+    "PatchTST": [
+     0.367,
+     0.385
+    ],
+    "FEDformer": [
+     0.426,
+     0.441
+    ],
+    "Autoformer": [
+     0.553,
+     0.496
+    ],
+    "Informer": [
+     0.795,
+     0.669
+    ],
+    "Pyraformer": [
+     0.557,
+     0.537
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm1",
+   "pred": 336,
+   "fptg": [
+    0.38960453154894725,
+    0.3999456735610109
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.426,
+     0.42
+    ],
+    "PatchTST": [
+     0.399,
+     0.41
+    ],
+    "FEDformer": [
+     0.445,
+     0.459
+    ],
+    "Autoformer": [
+     0.621,
+     0.537
+    ],
+    "Informer": [
+     1.212,
+     0.871
+    ],
+    "Pyraformer": [
+     0.754,
+     0.655
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm1",
+   "pred": 720,
+   "fptg": [
+    0.45266117418505464,
+    0.4414882232509115
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.491,
+     0.459
+    ],
+    "PatchTST": [
+     0.454,
+     0.439
+    ],
+    "FEDformer": [
+     0.543,
+     0.49
+    ],
+    "Autoformer": [
+     0.671,
+     0.561
+    ],
+    "Informer": [
+     1.166,
+     0.823
+    ],
+    "Pyraformer": [
+     0.908,
+     0.724
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm2",
+   "pred": 96,
+   "fptg": [
+    0.17269195423166,
+    0.2523506181930035
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.18,
+     0.264
+    ],
+    "PatchTST": [
+     0.175,
+     0.259
+    ],
+    "FEDformer": [
+     0.203,
+     0.287
+    ],
+    "Autoformer": [
+     0.255,
+     0.339
+    ],
+    "Informer": [
+     0.365,
+     0.453
+    ],
+    "Pyraformer": [
+     0.435,
+     0.507
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm2",
+   "pred": 192,
+   "fptg": [
+    0.23787794371917073,
+    0.29561856300591033
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.25,
+     0.309
+    ],
+    "PatchTST": [
+     0.241,
+     0.302
+    ],
+    "FEDformer": [
+     0.269,
+     0.328
+    ],
+    "Autoformer": [
+     0.281,
+     0.34
+    ],
+    "Informer": [
+     0.533,
+     0.563
+    ],
+    "Pyraformer": [
+     0.73,
+     0.673
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm2",
+   "pred": 336,
+   "fptg": [
+    0.29375322806945753,
+    0.3341594274775706
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.311,
+     0.348
+    ],
+    "PatchTST": [
+     0.305,
+     0.343
+    ],
+    "FEDformer": [
+     0.325,
+     0.366
+    ],
+    "Autoformer": [
+     0.339,
+     0.372
+    ],
+    "Informer": [
+     1.363,
+     0.887
+    ],
+    "Pyraformer": [
+     1.201,
+     0.845
+    ]
+   }
+  },
+  {
+   "dataset": "ETTm2",
+   "pred": 720,
+   "fptg": [
+    0.40261164487702306,
+    0.3989119389031554
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.412,
+     0.407
+    ],
+    "PatchTST": [
+     0.402,
+     0.4
+    ],
+    "FEDformer": [
+     0.421,
+     0.415
+    ],
+    "Autoformer": [
+     0.422,
+     0.419
+    ],
+    "Informer": [
+     3.379,
+     1.338
+    ],
+    "Pyraformer": [
+     3.625,
+     1.451
+    ]
+   }
+  },
+  {
+   "dataset": "Exchange",
+   "pred": 96,
+   "fptg": [
+    0.08099867796994295,
+    0.19955318917306833
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.086,
+     0.206
+    ],
+    "PatchTST": [
+     0.088,
+     0.205
+    ],
+    "FEDformer": [
+     0.148,
+     0.278
+    ],
+    "Autoformer": [
+     0.197,
+     0.323
+    ],
+    "Informer": [
+     0.847,
+     0.752
+    ],
+    "Pyraformer": [
+     0.376,
+     1.105
+    ]
+   }
+  },
+  {
+   "dataset": "Exchange",
+   "pred": 192,
+   "fptg": [
+    0.18374911769325558,
+    0.3045599941518242
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.177,
+     0.299
+    ],
+    "PatchTST": [
+     0.176,
+     0.299
+    ],
+    "FEDformer": [
+     0.271,
+     0.315
+    ],
+    "Autoformer": [
+     0.3,
+     0.369
+    ],
+    "Informer": [
+     1.204,
+     0.895
+    ],
+    "Pyraformer": [
+     1.748,
+     1.151
+    ]
+   }
+  },
+  {
+   "dataset": "Exchange",
+   "pred": 336,
+   "fptg": [
+    0.3614150201507833,
+    0.4354517979771151
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.331,
+     0.417
+    ],
+    "PatchTST": [
+     0.301,
+     0.397
+    ],
+    "FEDformer": [
+     0.46,
+     0.427
+    ],
+    "Autoformer": [
+     0.509,
+     0.524
+    ],
+    "Informer": [
+     1.672,
+     1.036
+    ],
+    "Pyraformer": [
+     1.874,
+     1.172
+    ]
+   }
+  },
+  {
+   "dataset": "Exchange",
+   "pred": 720,
+   "fptg": [
+    0.8902216421482259,
+    0.7108155976710164
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.847,
+     0.691
+    ],
+    "PatchTST": [
+     0.901,
+     0.714
+    ],
+    "FEDformer": [
+     1.195,
+     0.695
+    ],
+    "Autoformer": [
+     1.447,
+     0.941
+    ],
+    "Informer": [
+     2.478,
+     1.31
+    ],
+    "Pyraformer": [
+     1.943,
+     1.206
+    ]
+   }
+  },
+  {
+   "dataset": "Traffic",
+   "pred": 96,
+   "fptg": [
+    0.46647738963321894,
+    0.2940444136876149
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.395,
+     0.268
+    ],
+    "PatchTST": [
+     0.462,
+     0.295
+    ],
+    "FEDformer": [
+     0.587,
+     0.366
+    ],
+    "Autoformer": [
+     0.613,
+     0.388
+    ],
+    "Informer": [
+     0.719,
+     0.391
+    ],
+    "Pyraformer": [
+     2.085,
+     0.468
+    ]
+   }
+  },
+  {
+   "dataset": "Traffic",
+   "pred": 192,
+   "fptg": [
+    0.47103818051600116,
+    0.2943118048569579
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.417,
+     0.276
+    ],
+    "PatchTST": [
+     0.466,
+     0.296
+    ],
+    "FEDformer": [
+     0.604,
+     0.373
+    ],
+    "Autoformer": [
+     0.616,
+     0.382
+    ],
+    "Informer": [
+     0.696,
+     0.379
+    ],
+    "Pyraformer": [
+     0.867,
+     0.467
+    ]
+   }
+  },
+  {
+   "dataset": "Traffic",
+   "pred": 336,
+   "fptg": [
+    0.4844430089372586,
+    0.29833378893341733
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.433,
+     0.283
+    ],
+    "PatchTST": [
+     0.482,
+     0.304
+    ],
+    "FEDformer": [
+     0.621,
+     0.383
+    ],
+    "Autoformer": [
+     0.622,
+     0.337
+    ],
+    "Informer": [
+     0.777,
+     0.42
+    ],
+    "Pyraformer": [
+     0.869,
+     0.469
+    ]
+   }
+  },
+  {
+   "dataset": "Traffic",
+   "pred": 720,
+   "fptg": [
+    0.515768330834082,
+    0.3151148652765391
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.467,
+     0.302
+    ],
+    "PatchTST": [
+     0.514,
+     0.322
+    ],
+    "FEDformer": [
+     0.626,
+     0.382
+    ],
+    "Autoformer": [
+     0.66,
+     0.408
+    ],
+    "Informer": [
+     0.864,
+     0.472
+    ],
+    "Pyraformer": [
+     0.881,
+     0.473
+    ]
+   }
+  },
+  {
+   "dataset": "Weather",
+   "pred": 96,
+   "fptg": [
+    0.16283542332134224,
+    0.20835690912357216
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.174,
+     0.214
+    ],
+    "PatchTST": [
+     0.177,
+     0.218
+    ],
+    "FEDformer": [
+     0.217,
+     0.296
+    ],
+    "Autoformer": [
+     0.266,
+     0.336
+    ],
+    "Informer": [
+     0.3,
+     0.384
+    ],
+    "Pyraformer": [
+     0.896,
+     0.556
+    ]
+   }
+  },
+  {
+   "dataset": "Weather",
+   "pred": 192,
+   "fptg": [
+    0.20972798601769208,
+    0.2507430923073781
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.221,
+     0.254
+    ],
+    "PatchTST": [
+     0.225,
+     0.259
+    ],
+    "FEDformer": [
+     0.276,
+     0.336
+    ],
+    "Autoformer": [
+     0.307,
+     0.367
+    ],
+    "Informer": [
+     0.598,
+     0.544
+    ],
+    "Pyraformer": [
+     0.622,
+     0.624
+    ]
+   }
+  },
+  {
+   "dataset": "Weather",
+   "pred": 336,
+   "fptg": [
+    0.26641260087125,
+    0.2912511368939651
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.278,
+     0.296
+    ],
+    "PatchTST": [
+     0.278,
+     0.297
+    ],
+    "FEDformer": [
+     0.339,
+     0.38
+    ],
+    "Autoformer": [
+     0.359,
+     0.395
+    ],
+    "Informer": [
+     0.578,
+     0.523
+    ],
+    "Pyraformer": [
+     0.739,
+     0.753
+    ]
+   }
+  },
+  {
+   "dataset": "Weather",
+   "pred": 720,
+   "fptg": [
+    0.343902161269773,
+    0.343627539648847
+   ],
+   "baselines": {
+    "iTransformer": [
+     0.358,
+     0.347
+    ],
+    "PatchTST": [
+     0.354,
+     0.348
+    ],
+    "FEDformer": [
+     0.403,
+     0.428
+    ],
+    "Autoformer": [
+     0.419,
+     0.428
+    ],
+    "Informer": [
+     1.059,
+     0.741
+    ],
+    "Pyraformer": [
+     1.004,
+     0.934
+    ]
+   }
+  }
+ ]
+}
